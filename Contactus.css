@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman';
+    background-image: url(techy.jpeg);
+    backdrop-filter: blur(5px);
+    line-height: 1.6;
+    /* Set base text line height */
+     min-height: 500px;
+     width: 100%;
+     height: 100%;
+   
+     /* Needed to position the navbar */
+     position: relative;
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+
+/* The navbar */
+.topnav {
+    overflow: hidden; /* Hide the horizontal scroller if the viewport is less than the navbar's width */
+    background-color: #33333300;
+    margin-bottom: 30px;
+    z-index: 1000; /* Ensures navbar stays on top */
+    top: 0; /* Ensures navbar is at the top of the viewport */
+}
+
+a{
+    color: #121212;
+    text-decoration: none;
+}
+  
+  /* Navbar links */
+  .topnav a {
+    float: left; /* Make sure that the links stay side-by-side */
+    color: #ffffff;
+    text-align: center; /* Center the text */
+    padding: 1vw 2vw; /* Add some padding */;
+    text-decoration: none; /* Remove underline */
+    font-size: 1.2rem;
+    border-radius: 5px;
+    transition: border-radius 0.7s ease; /* Smooth  border transiosion */
+    transform: scale(1.05); /* Slight zoom effect */
+  }
+  
+  .topnav a:hover {
+    background-color: #f3f3f357;
+    color: black;
+    border-radius: 25px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }  
+
+/* Style inputs with type="text", select elements and textareas */
+input,
+select,
+textarea {
+    width: 100%;
+    /* Full width */
+    padding: 12px;
+    /* Some padding */
+    border: 1px solid #ccc;
+    /* Gray border */
+    border-radius: 4px;
+    /* Rounded borders */
+    box-sizing: border-box;
+    /* Make sure that padding and width stays in place */
+    margin-top: 6px;
+    /* Add a top margin */
+    margin-bottom: 16px;
+    /* Bottom margin */
+    resize: vertical
+        /* Allow the user to vertically resize the textarea (not horizontally) */
+}
+
+/* Style the submit button with a specific background color etc */
+input[type=submit] {
+    background-color: #046aaa;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* When moving the mouse over the submit button, add a darker green color */
+input[type=submit]:hover {
+    background-color: #0cded4;
+}
+
+/* Add a background color and some padding around the form */
+.container {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 50px;
+}

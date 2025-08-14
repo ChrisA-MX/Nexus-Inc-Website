@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact US</title>
+    <link rel="stylesheet" href="Contactus.css">
+    <link rel="website icon" type="png" href="Logo.png">
+</head>
+
+<body>
+    <div class="top_section">
+        <a href="index.html">
+          <div class="logo">
+            <img src="Logo.png" alt="Nexus.inc logo" width="50px" height="50px" style=" float: left;">
+            <h2 style="float: left; margin-top: 10px; margin-left: 10px; color: #ffffff;">Nexus.inc</h2>
+        </a>
+      </div>
+      <div class="topnav">
+        <a href="Blog A.html" style="margin-left: 10vw;">Blog</a>
+        <a href="Products.html">Products</a>
+        <a href="Apply.html">Application Form</a>
+        <a href="Contactus.html">Contact us</a>
+        <a href="SignUp_LogIn_Form.html" style="float: right;">Sign in</a>
+      </div>
+
+    <div class="container">
+        <form action="action_page.php">
+
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="Your first name..">
+
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+            <label for="fname">Email-Address</label>
+            <input type="email" id="fname" name="firstname" placeholder="Ghanas@example.com">
+
+            <label for="country">Country <span style="color: rgb(104, 102, 102);">(Choose the region closest to
+                    you)</span></label>
+            <select id="country" name="country">
+                <option value="asia">Asia</option>
+                <option value="australia">Australia</option>
+                <option value="brazil">Brazil</option>
+                <option value="canada">Canada</option>
+                <option value="ghana">Ghana</option>
+                <option value="nigeria">Nigeria</option>
+                <option value="russia">Russia</option>
+                <option value="uk">UK</option>
+                <option value="south africa">South Africa</option>
+
+            </select>
+
+            <label for="subject">Subject</label>
+            <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+            <button type="submit" value="Submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
